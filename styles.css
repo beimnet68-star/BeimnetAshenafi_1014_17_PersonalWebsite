@@ -1,0 +1,133 @@
+:root {
+    --bg: #f0f2f5;
+    --card: #ffffff;
+    --text: #222222;
+    --header: #1a1a2e;
+    --nav-text: #ffffff;
+    --accent: #4da6ff;
+}
+
+body.dark {
+    --bg: #121212;
+    --card: #1e1e1e;
+    --text: #f0f0f0;
+    --header: #000000;
+    --nav-text: #ffffff;
+    --accent: #ffa500;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+header {
+    background-color: var(--header);
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: var(--nav-text);
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+#themeToggle {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+section {
+    padding: 25px;
+    margin: 18px auto;
+    max-width: 900px;
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#home {
+    text-align: center;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent);
+}
+
+.project {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(128,128,128,0.2);
+}
+
+.project:last-child {
+    border-bottom: none;
+}
+
+.project img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+button[type="submit"] {
+    background: var(--accent);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--header);
+    color: white;
+    margin-top: 20px;
+}
