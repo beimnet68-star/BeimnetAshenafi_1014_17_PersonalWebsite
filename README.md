@@ -1,1 +1,0 @@
-This is my personal portfolio website built with HTML, CSS, and JavaScript for the Web Development assignment. It includes Home, About Me, Skills, Projects, Education, Contact, and References sections.
